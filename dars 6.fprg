@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="dars 6"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-21 07:56:06 PM"/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yMTswNzo0OTo0OCBQTTsyNzI0"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yMTswNzo1NjowNiBQTTsxOzI4MjQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="uzunlik" type="Real" array="False" size=""/>
+            <declare name="eni" type="Real" array="False" size=""/>
+            <declare name="perimetr" type="Real" array="False" size=""/>
+            <declare name="yuza" type="Real" array="False" size=""/>
+            <output expression="&quot;uzunlik kiriting&quot;" newline="True"/>
+            <input variable="uzunlik"/>
+            <output expression="&quot;enini kiriting&quot;" newline="True"/>
+            <input variable="eni"/>
+            <assign variable="perimetr" expression="2*(uzunlik+eni)"/>
+            <assign variable="yuza" expression="uzunlik*eni"/>
+            <output expression="&quot;Perimetr:&quot;&amp;perimetr" newline="True"/>
+            <output expression="&quot;Yuza:&quot;&amp;yuza" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

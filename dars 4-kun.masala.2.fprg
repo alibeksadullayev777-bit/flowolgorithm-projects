@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="dars 4-kun.masala.2"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 08:07:42 PM"/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNjswNzo1MjoxNSBQTTsyNzE3"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNjswODowNzo0MiBQTTsxOzI4MjY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ism" type="String" array="False" size=""/>
+            <declare name="Yosh" type="Integer" array="False" size=""/>
+            <declare name="Boy" type="Real" array="False" size=""/>
+            <declare name="Ball" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ismingizni kiriting&quot;" newline="True"/>
+            <input variable="Ism"/>
+            <output expression="&quot;Yoshingizni kiriting&quot;" newline="True"/>
+            <input variable="Yosh"/>
+            <output expression="&quot;Boyingizni kiriting&quot;" newline="True"/>
+            <input variable="Boy"/>
+            <output expression="&quot;Imtihondanolgan ballingizni kiriting&quot;" newline="True"/>
+            <input variable="Ball"/>
+            <if expression="Ball &gt;=100">
+                <then>
+                    <output expression="&quot;Otding&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Yiqilding&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

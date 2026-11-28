@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="uy ishi 4-kun.2"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 07:01:51 PM"/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNTsxMTozNjo0MiBQTTsyNzEz"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNjswNzowMTo1MSBQTTsyOzI4MjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ball" type="Integer" array="False" size=""/>
+            <output expression="&quot;Balinggizni kiriting&quot;" newline="True"/>
+            <input variable="Ball"/>
+            <if expression="ball &gt;= 60">
+                <then>
+                    <output expression="&quot;siz o'tdingiz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Yiqilding&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

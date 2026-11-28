@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="dars 4-kun.masala.5"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 10:19:11 PM"/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNjswODozODo1NyBQTTsyNzI4"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNjsxMDoxOToxMSBQTTszOzI4MjA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ism" type="String" array="False" size=""/>
+            <declare name="Familiya" type="String" array="False" size=""/>
+            <declare name="Yonalish" type="String" array="False" size=""/>
+            <declare name="Yosh" type="Integer" array="False" size=""/>
+            <declare name="Smestr" type="Integer" array="False" size=""/>
+            <declare name="Ball" type="Integer" array="False" size=""/>
+            <declare name="Davomat" type="Integer" array="False" size=""/>
+            <declare name="Baho" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ismini kiriting&quot;" newline="True"/>
+            <input variable="Ism"/>
+            <output expression="&quot;Familiyasini kiriting&quot;" newline="True"/>
+            <input variable="Familiya"/>
+            <output expression="&quot;Yonalishini kiriting&quot;" newline="True"/>
+            <input variable="Yonalish"/>
+            <output expression="&quot;Yoshini kiriting&quot;" newline="True"/>
+            <input variable="Yosh"/>
+            <output expression="&quot;Smestr raqamini kiriting&quot;" newline="True"/>
+            <input variable="Smestr"/>
+            <output expression="&quot;Imtihon ballini kiriting&quot;" newline="True"/>
+            <input variable="Ball"/>
+            <output expression="&quot;Davomat foizini kiriting&quot;" newline="True"/>
+            <input variable="Davomat"/>
+            <output expression="&quot;Ortacha bahosini kiriting&quot;" newline="True"/>
+            <input variable="Baho"/>
+            <if expression="Ball &gt;=85 and Davomat &gt;=80 and Baho&gt;=4">
+                <then>
+                    <output expression="&quot;Stipendiya yo'q&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Stipendiya bor&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

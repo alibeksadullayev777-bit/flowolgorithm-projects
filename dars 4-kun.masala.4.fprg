@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="dars 4-kun.masala.4"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 08:37:02 PM"/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNjswODozMDozMiBQTTsyNzEz"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0yNjswODozNzowMiBQTTsxOzI4MjU="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ism" type="String" array="False" size=""/>
+            <declare name="Yosh" type="Real" array="False" size=""/>
+            <declare name="Boy" type="Real" array="False" size=""/>
+            <declare name="Vazn" type="Real" array="False" size=""/>
+            <output expression="&quot;Ismini kiriting&quot;" newline="True"/>
+            <input variable="Ism"/>
+            <output expression="&quot;Yoshini kiriting&quot;" newline="True"/>
+            <input variable="Yosh"/>
+            <output expression="&quot;Boyini kiriting&quot;" newline="True"/>
+            <input variable="Boy"/>
+            <output expression="&quot;Vaznini kiriting&quot;" newline="True"/>
+            <input variable="Vazn"/>
+        </body>
+    </function>
+</flowgorithm>

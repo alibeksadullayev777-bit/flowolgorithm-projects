@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="alibek"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-17 08:25:51 PM"/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0xNzswODoxMzo1NiBQTTsyNzIw"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMS0xNzswODoyNTo1MSBQTTsyOzI4Mjc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Year" type="Integer" array="False" size=""/>
+            <declare name="yosh" type="Integer" array="False" size=""/>
+            <output expression="&quot;Tug'ilgan yilingizni kiriting&quot;" newline="True"/>
+            <input variable="Year"/>
+            <assign variable="Yosh" expression="2026-Year"/>
+            <output expression="Yosh" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
