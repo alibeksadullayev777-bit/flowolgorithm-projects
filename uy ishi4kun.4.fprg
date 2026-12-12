@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="uy ishi4kun.4"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 08:09:13 "/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMi0xMDsiMDg6MDQ6MTcgIjsyNjIy"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMi0xMDsiMDg6MDk6MTMgIjsxOzI3MzE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;qaysi sonning ladvali kerak?&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <output expression="n &amp; &quot; x &quot; &amp; i &amp; &quot; = &quot; &amp; (n * i)" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

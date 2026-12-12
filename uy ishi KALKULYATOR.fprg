@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="uy ishi KALKULYATOR"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 06:33:41 "/>
+        <attribute name="created" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMi0xMTsiMDY6MTU6MTkgIjsyNjI1"/>
+        <attribute name="edited" value="dXNlcjtXSU4tQzY3NjdHRjlCSVE7MjAyNi0xMi0xMTsiMDY6MzM6NDEgIjsxOzI3Mjg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, natija" type="Real" array="False" size=""/>
+            <declare name="amal" type="String" array="False" size=""/>
+            <output expression="&quot;=== KALKULYATOR===&quot;" newline="True"/>
+            <output expression="&quot;Birinchi sonni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;amalni tanlang (+, -, *, /):&quot;" newline="True"/>
+            <input variable="amal"/>
+            <output expression="&quot;ikkinchi sonni kiriting:&quot;" newline="True"/>
+            <input variable="b"/>
+            <if expression="amal == &quot;+&quot;">
+                <then>
+                    <output expression="a &amp; &quot;+&quot; &amp; b &amp; &quot;=&quot; &amp; (a+b)" newline="True"/>
+                </then>
+                <else>
+                    <if expression="amal == &quot;-&quot;">
+                        <then>
+                            <output expression="a &amp; &quot;-&quot; &amp; b &amp; &quot;=&quot; &amp; (a-b)" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="amal == &quot;*&quot;">
+                                <then>
+                                    <output expression="a &amp; &quot;*&quot; &amp; b &amp; &quot;=&quot; &amp; (a*b)" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="amal == &quot;/&quot;">
+                                        <then>
+                                            <if expression="b == 0">
+                                                <then>
+                                                    <output expression="&quot;Xato: nolga bolish mumkin emas!&quot;" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <output expression="a &amp; &quot;/&quot; &amp; b &amp; &quot;=&quot; &amp; (a/b)" newline="True"/>
+                                                </else>
+                                            </if>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;Xato notogri amal belgisi!&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
